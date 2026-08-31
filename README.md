@@ -7,7 +7,7 @@
 > Enterprise-grade Case Management solution for automating end-to-end movie ticket booking with automated PDF ticket confirmation.
 
 ### 🔗 Live Application
-**URL:** https://kr0jfr64.pegacea.net/prweb/app/sales-automation-2/
+**URL:** https://kr0jfr64.pegacea.net/prweb/app/sales-automation-2/7dDw8f1ha9sKuQCWTYEGQ4KIfKjcJMwn*/!STANDARD?pzuiactionzzz=CXtycX1mYzdlZjc2NzJmOTBjZDk4OTdiYjA3ZTIyYWMyNzIwZjk3NDBmYzNiYjZkMjZmZGM4Mjc5ZGUwNDdjYTJlMGJjMzQ2ZDU3NmU0NzU3NjBkMWQ2NzJiZDBjNTFhMzcyNGY=*
 **Access:** Pega Infinity Trial - Preview Mode
 **Version:** 25.1.3
 
