@@ -9,7 +9,7 @@
 ### 🔗 Live Application
 **URL:** https://kr0jfr64.pegacea.net/prweb/app/sales-automation-2/
 
-**Word Document link:** https://1drv.ms/w/c/62C6FAA8BC147BDE/IQDbtpOpJD26RJinVInZJp8SAQw-O2YW4qmAgJoLwREoGgo?e=jfgZ5M
+**Word Document link:** https://1drv.ms/w/c/62C6FAA8BC147BDE/IQDbtpOpJD26RJinVInZJp8SAQw-O2YW4qmAgJoLwREoGgo?e=Qq0oFl
 
 **Access:** Pega Infinity Trial - Preview Mode
 **Version:** 25.1.3
